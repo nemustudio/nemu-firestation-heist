@@ -1,0 +1,15 @@
+# FiveM
+*.log
+*.db
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Backup files
+*.backup
+*.bak
